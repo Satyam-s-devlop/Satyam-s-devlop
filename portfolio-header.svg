@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-labelledby="title desc">
+  <title id="title">Satyam Shukla</title>
+  <desc id="desc">JavaScript, React and Node.js. An orange film reel and a strip of film reference CinemaHub.</desc>
+  <defs>
+    <pattern id="paper" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.7" fill="#735f3a" opacity=".2"/></pattern>
+    <pattern id="perf" x="0" y="0" width="21" height="12" patternUnits="userSpaceOnUse"><rect x="3" y="3" width="10" height="5" rx="1" fill="#f8eedc"/></pattern>
+    <g id="slot"><ellipse cx="0" cy="-52" rx="19" ry="23" fill="#f9edd8"/></g>
+  </defs>
+  <rect width="960" height="220" fill="#f9edd8"/>
+  <rect width="960" height="220" fill="url(#paper)"/>
+  <path d="M0 0h12v220H0z" fill="#d64e2c"/>
+  <g transform="translate(793 103) rotate(16)">
+    <circle r="96" fill="#303831"/>
+    <circle r="91" fill="#df6039"/>
+    <circle r="83" fill="none" stroke="#303831" stroke-width="1.5"/>
+    <use href="#slot"/><use href="#slot" transform="rotate(72)"/><use href="#slot" transform="rotate(144)"/><use href="#slot" transform="rotate(216)"/><use href="#slot" transform="rotate(288)"/>
+    <circle r="16" fill="#303831"/><circle r="5" fill="#f9edd8"/>
+  </g>
+  <g transform="translate(599 181) rotate(-7)">
+    <rect width="400" height="65" fill="#29322e"/>
+    <rect width="400" height="9" fill="url(#perf)"/><rect y="55" width="400" height="10" fill="url(#perf)"/>
+    <path d="M8 12h59v39H8z M74 12h59v39H74z M140 12h59v39h-59z M206 12h59v39h-59z M272 12h59v39h-59z M338 12h59v39h-59z" fill="#87aaa0"/>
+  </g>
+  <text x="53" y="119" fill="#25352f" font-family="Georgia,serif" font-size="76" font-weight="bold" letter-spacing="-3">Satyam Shukla</text>
+  <path d="M57 151h41" stroke="#c4472c" stroke-width="4"/>
+  <text x="114" y="158" fill="#33473f" font-family="monospace" font-size="19">JavaScript / React / Node.js</text>
+</svg>
