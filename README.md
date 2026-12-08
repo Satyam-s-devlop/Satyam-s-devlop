@@ -1,13 +1,19 @@
-![Satyam Shukla — JavaScript, React and Node.js](https://raw.githubusercontent.com/Satyam-s-devlop/Satyam-s-devlop/main/portfolio-header.svg)
+![Satyam Shukla — Full Stack Developer](https://raw.githubusercontent.com/Satyam-s-devlop/Satyam-s-devlop/main/portfolio-header.svg)
 
-Hi, I’m Satyam. I build things for the web with React, and I’m learning how the Node.js tools behind those apps work.
-## CinemaHub
+## About Me
 
-CinemaHub is my React app for exploring films from the Internet Archive. Pick a title and the player checks which video files and subtitles the archive actually has. One detail to try locally: start a film in a second CinemaHub tab and the first tab pauses.
+I'm an engineering student passionate about software development, problem-solving, and building practical applications.
 
-Built with **React, Vite and Tailwind CSS**. [Explore CinemaHub and run it locally →](https://github.com/Satyam-s-devlop/cinemahub#get-started)
+- Currently exploring full-stack web development and open-source development.
+- Improving my data structures and algorithms skills using C++.
+- Interested in building scalable, reliable, and user-friendly applications.
+- Learning new technologies through hands-on projects.
+- Open to collaboration, open-source contributions, and software engineering opportunities.
 
-## Open source · Neutralinojs CLI
+## What I'm Working On
 
-- **When a release lookup goes wrong.** A malformed response could crash the CLI before it reached its nightly fallback. My pull request proposes a fix with regression tests for three kinds of invalid responses. [Read the patch →](https://github.com/neutralinojs/neutralinojs-cli/pull/480)
-- **Why would a folder named `blog` break auto-reload?** A wildcard in the log-file filter also matched the name of the folder. The report compares real edits under `blog/` and `news/` so you can reproduce it. [See the reproduction →](https://github.com/neutralinojs/neutralinojs-cli/issues/481)
+- Full-stack web applications
+- Open-source contributions
+- Data structures and algorithms
+- Backend development and databases
+- Exploring system design and modern development tools
