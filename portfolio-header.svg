@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-labelledby="title desc">
   <title id="title">Satyam Shukla</title>
-  <desc id="desc">JavaScript, React and Node.js. An orange film reel and a strip of film reference CinemaHub.</desc>
+  <desc id="desc">. An orange film reel and a strip of film reference CinemaHub.</desc>
   <defs>
     <pattern id="paper" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.7" fill="#735f3a" opacity=".2"/></pattern>
     <pattern id="perf" x="0" y="0" width="21" height="12" patternUnits="userSpaceOnUse"><rect x="3" y="3" width="10" height="5" rx="1" fill="#f8eedc"/></pattern>
